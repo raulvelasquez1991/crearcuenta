@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Mayorista de Ropa - Venta al por Mayor</title>
+	<link rel="stylesheet" href="css/estilos.css">
+ </head>
+<body>
+	<nav class="nav">
+		<div class="nav-left">
+			<h1>ropa de moda</h1>
+		</div>
+		<div class="nav-right">
+			<button id="btnRegister" class="btn">Crear cuenta</button>
+			<button id="btnLogin" class="btn">Login</button>
+		</div>
+	</nav>
+
+	<!-- Hero / Portada -->
+	<header class="hero">
+		<div class="hero-content">
+			<h1>Ventas al por mayor</h1>
+			<p>Calidad, variedad y precios competitivos para tiendas y distribuidores.</p>
+			<button class="btn large" style="margin-top: 15px;" onclick="document.getElementById('btnRegister').click()">Crear cuenta mayorista</button>
+		</div>
+	</header>
+
+	<div id="message" class="message" aria-live="polite"></div>
+
+	<!-- Formularios (ocultos por defecto) -->
+	<section class="forms">
+		<form id="registerForm" class="form hidden">
+			<h2>Crear cuenta</h2>
+			<label>Nombre completo
+				<input id="regName" type="text" placeholder="Ej. Juan Pérez" required>
+			</label>
+			<label>Nombre de usuario (email)
+				<input id="regEmail" type="email" placeholder="correo@ejemplo.com" required>
+			</label>
+			<label>Numero móvil
+				<input id="regMobile" type="tel" placeholder="+34123456789" required>
+			</label>
+			<label>Contraseña
+				<input id="regPassword" type="password" placeholder="Mín 8, mayúsculas, minúsculas, número y símbolo" required>
+			</label>
+			<label class="showpass"><input type="checkbox" id="regShow"> Mostrar contraseña</label>
+			<button type="submit" class="btn primary">Registrar</button>
+		</form>
+
+		<form id="loginForm" class="form hidden">
+			<h2>Iniciar sesión</h2>
+			<label>Usuario (email)
+				<input id="loginEmail" type="email" placeholder="correo@ejemplo.com" required>
+			</label>
+			<label>Contraseña
+				<input id="loginPassword" type="password" placeholder="Tu contraseña" required>
+			</label>
+			<label class="showpass"><input type="checkbox" id="loginShow"> Mostrar contraseña</label>
+			<button type="submit" class="btn primary">Entrar</button>
+		</form>
+
+		<form id="recoverForm" class="form hidden">
+			<h2>Recuperar / Actualizar contraseña</h2>
+			<label>Nuevo contraseña
+				<input id="newPassword" type="password" placeholder="Mín 8, mayúsculas, minúsculas, número y símbolo" required>
+			</label>
+			<label>Confirmar contraseña
+				<input id="confirmPassword" type="password" placeholder="Repite la nueva contraseña" required>
+			</label>
+			<label class="showpass"><input type="checkbox" id="recoverShow"> Mostrar contraseña</label>
+			<button type="submit" class="btn primary">Actualizar contraseña</button>
+		</form>
+	</section>
+
+	<!-- Productos -->
+	<main class="products-section">
+		<h3>Productos destacados</h3>
+		<p style="text-align: center; margin-bottom: 20px; color: #fff; font-size: 1.1rem;">Venta al por mayor - Pedido mínimo 50 unidades</p>
+		<div class="products">
+			<article class="card">
+				<img src="img/pexels-photo-298863.jpeg" alt="Ropa casual">
+				<h4>Colección Casual</h4>
+				<p class="price">$12.50/unidad</p>
+				<p style="color: #666; font-size: 0.9rem; margin-top: 4px;">Todas las tallas</p>
+			</article>
+			<article class="card">
+				<img src="img/pexels-photo-428338.jpeg" alt="Ropa deportiva">
+				<h4>Línea Deportiva</h4>
+				<p class="price">$15.90/unidad</p>
+				<p style="color: #666; font-size: 0.9rem; margin-top: 4px;">Variedad de colores</p>
+			</article>
+			<article class="card">
+				<img src="img/pexels-photo-7679721.jpeg" alt="Ropa elegante">
+				<h4>Colección Elegante</h4>
+				<p class="price">$22.00/unidad</p>
+				<p style="color: #666; font-size: 0.9rem; margin-top: 4px;">Eventos especiales</p>
+			</article>
+		</div>
+
+		<!-- Sección de beneficios -->
+		<div style="margin-top: 40px; padding: 30px; background: rgba(15, 52, 96, 0.95); border-radius: 12px; color: #fff;">
+			<h3 style="text-align: center; color: #e94560; margin-bottom: 20px;">¿Por qué comprar al por mayor con nosotros?</h3>
+			<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+				<div style="text-align: center;">
+					<div style="font-size: 3rem; color: #e94560;">📦</div>
+					<h4 style="color: #fff;">Pedidos mínimos accesibles</h4>
+					<p>Desde 50 unidades para comenzar tu negocio</p>
+				</div>
+				<div style="text-align: center;">
+					<div style="font-size: 3rem; color: #e94560;">💰</div>
+					<h4 style="color: #fff;">Precios competitivos</h4>
+					<p>Los mejores precios del mercado mayorista</p>
+				</div>
+				<div style="text-align: center;">
+					<div style="font-size: 3rem; color: #e94560;">🚚</div>
+					<h4 style="color: #fff;">Envío rápido</h4>
+					<p>Entrega en 3-5 días hábiles</p>
+				</div>
+				<div style="text-align: center;">
+					<div style="font-size: 3rem; color: #e94560;">✨</div>
+					<h4 style="color: #fff;">Calidad garantizada</h4>
+					<p>Productos certificados y de alta calidad</p>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<footer class="footer">
+		<p>© 2025 FashionWholesale — Venta al por mayor</p>
+	</footer>
+
+	<script src="js/scrip.js"></script>
+</body>
+</html>
